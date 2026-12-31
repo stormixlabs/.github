@@ -11,4 +11,4 @@
 | **Sk** | [sketchup-mcp](https://github.com/Stormix/sketchup-mcp) | Ask your AI app to look at, measure and edit the model you have open in SketchUp. |
 | **Tr** | [transcripts-mcp](https://github.com/Stormix/transcripts-mcp) | Search your Cursor, Claude Code and Codex conversations from any MCP client. [Website](https://transcriptsmcp.dev) |
 
-Made by [Stormix](https://stormix.dev).
+[labs.stormix.dev](https://labs.stormix.dev). Made by [Stormix](https://stormix.dev).
