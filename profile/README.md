@@ -2,7 +2,7 @@
 
 | | Project | What it does |
 | --- | --- | --- |
-| **In** | [ink](https://github.com/Stormix/ink) | A native design editor where you and your coding agents work on the same canvas. [Website](https://ink.stormix.dev) |
+| **In** | [ink](https://github.com/stormixlabs/ink) | A native design editor where you and your coding agents work on the same canvas. [Website](https://ink.stormix.dev) |
 | **Vn** | [vein](https://github.com/stormixlabs/vein) | A code graph that shows Claude Code and Codex what calls what. Work in progress. [Website](https://vein.stormix.dev) |
 | **Sc** | [sidecanvas](https://github.com/stormixlabs/sidecanvas) | A shared whiteboard. Sketch or circle something, press Send, and the agent answers on the board. [Website](https://sidecanvas.stormix.dev) |
 | **Sk** | [sketchup-mcp](https://github.com/stormixlabs/sketchup-mcp) | Ask your AI app to look at, measure and edit the model you have open in SketchUp. |
