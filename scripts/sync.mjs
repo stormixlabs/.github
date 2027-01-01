@@ -1,6 +1,6 @@
-// Rebuilds the banner and the table in profile/README.md from a checkout of stormixlabs/labs.
+// Rebuilds the banner, the social preview and the table in profile/README.md from a checkout of stormixlabs/labs.
 //   node scripts/sync.mjs <path to labs>
-import { readFile, writeFile } from 'node:fs/promises';
+import { copyFile, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
@@ -24,6 +24,8 @@ const before = await readFile(readme, 'utf8');
 const block = /(<!-- tools:start[^>]*-->)[\s\S]*?(<!-- tools:end -->)/;
 if (!block.test(before)) throw new Error('profile/README.md has lost its tools markers');
 await writeFile(readme, before.replace(block, (_, start, end) => `${start}\n\n${table}\n\n${end}`));
+
+await copyFile(join(labs, 'public/social-preview.png'), join(root, 'brand/social-preview.png'));
 
 const [width, height] = [2560, 640];
 const frame = { width: 2560, height: 1280, channels: 4 };

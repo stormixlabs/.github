@@ -31,7 +31,7 @@ jobs:
       - run: npm run sync -- labs
       - name: Commit what changed
         run: |
-          git add profile/README.md brand/readme-banner.png
+          git add profile/README.md brand/readme-banner.png brand/social-preview.png
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
